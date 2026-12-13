@@ -10,7 +10,7 @@ function Footer(){
                     <h2 className='font-semibold'>CodeSphere</h2>
                 </div>
                 <p className='text-gray-500 text-sm max-w-xl mx-auto'>
-                    AI-Powered interview preparation platform designed to improve communication skills , technical depth and professional confidence and prepare well for interviews.
+                    AI-Powered interview preparation platform designed to improve communication skills , technical depth and professional confidence.
                 </p>
             </div>
 
