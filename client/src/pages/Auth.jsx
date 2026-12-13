@@ -68,7 +68,7 @@ const Auth = ({isModel=false}) => {
              <FcGoogle size={20}/> continue with Google
           </motion.button>
     </motion.div>
-
+     
     </div>
   )
 }
